@@ -209,7 +209,7 @@ Real products for real businesses, plus my own. Every card opens the live site.
 
 **Also built (private or not deployed):**
 
-- **El Galillo:** point of sale for a 12-table restaurant, with waiter tablets, a cashier and kitchen tickets on thermal printers. I installed the waiter tablets and kitchen printers and wrote the staff guides. *React · TypeScript · Supabase*
+- **El Galillo:** point of sale for a 12-table restaurant, with waiter tablets, a cashier and kitchen tickets on thermal printers. I installed the waiter tablets and 3 kitchen printers and wrote the staff guides. *React · TypeScript · Supabase*
 - **El Rincón de los Antojitos:** finance dashboard for daily sales, costs, expenses, profit and accounts receivable. *React · Firebase*
 - **ApexLumen:** Django educational platform with authentication, contributions, search, permissions, ratings, comments and multi-format media.
 
