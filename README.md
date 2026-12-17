@@ -16,7 +16,7 @@
 </p>
 
 <p align="center">
-  🇳🇮 Nicaraguan developer &nbsp;·&nbsp; 📍 Tuxtla Gutiérrez, Mexico (UTC−6) &nbsp;·&nbsp; 🟢 Available for a full-time role, remote or on-site
+  🇳🇮 Nicaraguan developer &nbsp;·&nbsp; 📍 Managua, Nicaragua (UTC−6) &nbsp;·&nbsp; 🟢 Available for a full-time role, remote or on-site
 </p>
 
 <p align="center">
@@ -50,7 +50,7 @@
 
 <br>
 
-Soy **Huascar Ignacio D Trinidad Arguello**, **Full-Stack Software Developer** autodidacta de Nicaragua, ahora en Tuxtla Gutiérrez, México. Desde 2025 he entregado sitios web, sistemas internos y apps para negocios reales en Nicaragua, México y Estados Unidos, y construyo mis propias herramientas de código abierto: **[TrinaxAI](https://github.com/TrinaxCode/TrinaxAI)** (un asistente de IA local que cita tus archivos) y **[MirrorLab](https://github.com/TrinaxCode/mirrorlab)** (una cámara virtual controlada con gestos de la mano).
+Soy **Huascar Ignacio D Trinidad Arguello**, **Full-Stack Software Developer** autodidacta de Managua, Nicaragua. Desde 2025 he entregado sitios web, sistemas internos y apps para negocios reales en Nicaragua, México y Estados Unidos, y construyo mis propias herramientas de código abierto: **[TrinaxAI](https://github.com/TrinaxCode/TrinaxAI)** (un asistente de IA local que cita tus archivos) y **[MirrorLab](https://github.com/TrinaxCode/mirrorlab)** (una cámara virtual controlada con gestos de la mano).
 
 Busco un puesto de **tiempo completo**, remoto o presencial, con inicio inmediato, y sigo aceptando proyectos freelance. Todo mi trabajo, con demos y CV en español e inglés, está en **[trinaxcode.com](https://trinaxcode.com)**. Escríbeme a [contact@trinaxcode.com](mailto:contact@trinaxcode.com).
 
@@ -60,7 +60,7 @@ Busco un puesto de **tiempo completo**, remoto o presencial, con inicio inmediat
 
 I'm **Huascar Ignacio D Trinidad Arguello**, a self-taught **Full-Stack Software Developer** who went from gift pages for family and friends to shipping real products: websites, internal systems and apps for businesses in Nicaragua, Mexico and the United States, plus my own open-source tools.
 
-I don't only write the code. I talk with the client, learn how the business actually runs, and stay until it works. At Comedor Doña Chola that meant setting up the waiter tablets and kitchen printers and writing the cashier guides for the staff.
+I don't only write the code. I talk with the client, learn how the business actually runs, and stay until it works. At El Galillo that meant setting up the waiter tablets and kitchen printers and writing the cashier guides for the staff.
 
 My favorite problems live where **product thinking, backend engineering, and applied AI** meet. I care about privacy, safe defaults, and owning the whole path from an idea to something people actually use.
 
@@ -157,10 +157,10 @@ Real products for real businesses, plus my own. Every card opens the live site.
       <br><sub>Django · PostgreSQL · Cloudinary · Railway</sub>
     </td>
     <td width="50%" valign="top">
-      <a href="https://conta-ni.web.app/"><img src="assets/site-contani.webp" alt="ContaNI dashboard in demo mode" width="100%"></a>
-      <br><strong><a href="https://conta-ni.web.app/">ContaNI</a></strong>
+      <a href="https://contani.web.app/"><img src="assets/site-contani.webp" alt="ContaNI dashboard in demo mode" width="100%"></a>
+      <br><strong><a href="https://contani.web.app/">ContaNI</a></strong>
       <br>Accounting for small businesses in Nicaragua: ledger, VAT (IVA), bank reconciliation and month-end close. Demo without an account.
-      <br><sub>Next.js · TypeScript · Supabase · Clerk · 890+ tests</sub>
+      <br><sub>Next.js · TypeScript · Supabase · Clerk · 979 tests</sub>
     </td>
   </tr>
   <tr>
@@ -171,8 +171,8 @@ Real products for real businesses, plus my own. Every card opens the live site.
       <br><sub>JavaScript · Node · Firebase · Vercel</sub>
     </td>
     <td width="50%" valign="top">
-      <a href="https://trinaxbank.vercel.app/"><img src="assets/site-trinaxbank.webp" alt="TrinaxBank sign-in screen" width="100%"></a>
-      <br><strong><a href="https://trinaxbank.vercel.app/">TrinaxBank</a></strong> · <a href="https://github.com/TrinaxCode/TrinaxBank">source</a>
+      <a href="https://github.com/TrinaxCode/TrinaxBank"><img src="assets/site-trinaxbank.webp" alt="TrinaxBank sign-in screen" width="100%"></a>
+      <br><strong><a href="https://github.com/TrinaxCode/TrinaxBank">TrinaxBank</a></strong> · <a href="https://github.com/TrinaxCode/TrinaxBank">source</a>
       <br>Educational banking simulation: integer-cent money, atomic transfers with idempotency keys and step-up verification.
       <br><sub>Next.js · Prisma · NextAuth · 240+ tests · MIT</sub>
     </td>
@@ -209,7 +209,7 @@ Real products for real businesses, plus my own. Every card opens the live site.
 
 **Also built (private or not deployed):**
 
-- **Comedor Doña Chola:** point of sale for a 12-table restaurant, with waiter tablets, a cashier and kitchen tickets on thermal printers. I installed 4 tablets and 4 printers and wrote the staff guides. *React · TypeScript · Supabase*
+- **El Galillo:** point of sale for a 12-table restaurant, with waiter tablets, a cashier and kitchen tickets on thermal printers. I installed the waiter tablets and kitchen printers and wrote the staff guides. *React · TypeScript · Supabase*
 - **El Rincón de los Antojitos:** finance dashboard for daily sales, costs, expenses, profit and accounts receivable. *React · Firebase*
 - **ApexLumen:** Django educational platform with authentication, contributions, search, permissions, ratings, comments and multi-format media.
 
@@ -227,7 +227,7 @@ Real products for real businesses, plus my own. Every card opens the live site.
 - **2023** · Gifts for family and practice websites
 - **2024** · Python, Django and my GitHub account (October)
 - **2025** · Harvard CS50W · first clients: Belcons, CEDAS, El Jobo, Rednura
-- **2026** · CS50x, HarvardX Professional Certificate and Stanford Code in Place · Comedor Doña Chola, Shine Coffee, Neotonic, ContaNI · TrinaxAI on npm · MirrorLab · trinaxcode.com
+- **2026** · CS50x, HarvardX Professional Certificate and Stanford Code in Place · El Galillo, Shine Coffee, Neotonic, ContaNI · TrinaxAI on npm · MirrorLab · trinaxcode.com
 
 The constant has been simple: every project should teach me something the previous one could not.
 
