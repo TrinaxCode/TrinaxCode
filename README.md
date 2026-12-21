@@ -31,7 +31,7 @@
   <tr>
     <td align="center"><strong>12</strong><br><sub>projects</sub></td>
     <td align="center"><strong>3</strong><br><sub>client countries</sub></td>
-    <td align="center"><strong>3</strong><br><sub>open-source repos</sub></td>
+    <td align="center"><strong>4</strong><br><sub>open-source repos</sub></td>
     <td align="center"><strong>5</strong><br><sub>verified certificates</sub></td>
   </tr>
 </table>
@@ -40,6 +40,7 @@
   <a href="#-what-i-bring">What I bring</a> ·
   <a href="#-flagship-project-trinaxai">TrinaxAI</a> ·
   <a href="#-mirrorlab">MirrorLab</a> ·
+  <a href="#-trinaxsystem">trinaxsystem</a> ·
   <a href="#-selected-work">Selected work</a> ·
   <a href="#-education--certificates">Certificates</a> ·
   <a href="#-lets-build-something-useful">Contact</a>
@@ -50,7 +51,7 @@
 
 <br>
 
-Soy **Huascar Ignacio D Trinidad Arguello**, **Full-Stack Software Developer** autodidacta de Managua, Nicaragua. Desde 2025 he entregado sitios web, sistemas internos y apps para negocios reales en Nicaragua, México y Estados Unidos, y construyo mis propias herramientas de código abierto: **[TrinaxAI](https://github.com/TrinaxCode/TrinaxAI)** (un asistente de IA local que cita tus archivos) y **[MirrorLab](https://github.com/TrinaxCode/mirrorlab)** (una cámara virtual controlada con gestos de la mano).
+Soy **Huascar Ignacio D Trinidad Arguello**, **Full-Stack Software Developer** autodidacta de Managua, Nicaragua. Desde 2025 he entregado sitios web, sistemas internos y apps para negocios reales en Nicaragua, México y Estados Unidos, y construyo mis propias herramientas de código abierto: **[TrinaxAI](https://github.com/TrinaxCode/TrinaxAI)** (un asistente de IA local que cita tus archivos), **[MirrorLab](https://github.com/TrinaxCode/mirrorlab)** (una cámara virtual controlada con gestos de la mano) y **[trinaxsystem](https://github.com/TrinaxCode/trinaxsystem)** (un agente de IA dirige el trabajo, otros lo construyen y uno de otro proveedor lo revisa).
 
 Busco un puesto de **tiempo completo**, remoto o presencial, con inicio inmediato, y sigo aceptando proyectos freelance. Todo mi trabajo, con demos y CV en español e inglés, está en **[trinaxcode.com](https://trinaxcode.com)**. Escríbeme a [contact@trinaxcode.com](mailto:contact@trinaxcode.com).
 
@@ -66,7 +67,7 @@ My favorite problems live where **product thinking, backend engineering, and app
 
 ```yaml
 current_focus:  "Local-first AI, full-stack web, developer tools"
-building:       "TrinaxAI · MirrorLab · ContaNI"
+building:       "TrinaxAI · MirrorLab · trinaxsystem · ContaNI"
 working_style:  "Spec → plan → tests → review → ship (AI agents help, they don't decide)"
 languages:      "Spanish (native) · English (C2, EF SET 72/100)"
 availability:   "Full-time, remote or on-site, immediate start · freelance projects welcome"
@@ -142,6 +143,30 @@ trinaxai setup
 <p align="center">
   <a href="https://mirrorlabapp.web.app/en/"><strong>Website</strong></a> ·
   <a href="https://github.com/TrinaxCode/mirrorlab"><strong>Source →</strong></a>
+</p>
+
+## 🤖 trinaxsystem
+
+**One AI coding agent leads, the others build, a rival reviews.** Type `/trinaxsystem` with a request in Claude Code, Codex, Grok, Antigravity or Command Code: the lead splits the work, asks you which agents to use, hands out the tasks, runs the tests before accepting each part, has an agent from another vendor review it, and makes the commits.
+
+<p align="center">
+  <a href="https://trinaxcode.github.io/trinaxsystem/en/"><img src="https://raw.githubusercontent.com/TrinaxCode/trinaxsystem/main/docs/media/demo/hero-en.webp" alt="trinaxsystem asks which agents to use; next to it, the page they built and the final table with each task, its agent and its commit" width="720"></a>
+</p>
+
+<p align="center">
+  <a href="https://github.com/TrinaxCode/trinaxsystem/actions/workflows/check.yml"><img src="https://github.com/TrinaxCode/trinaxsystem/actions/workflows/check.yml/badge.svg" alt="CI"></a>
+  <a href="https://github.com/TrinaxCode/trinaxsystem/blob/main/LICENSE"><img src="https://img.shields.io/badge/license-MIT-3d5afe?style=flat-square" alt="License: MIT"></a>
+  <img src="https://img.shields.io/badge/Windows_%7C_macOS_%7C_Linux-0e7f71?style=flat-square" alt="Windows, macOS and Linux">
+</p>
+
+- **You stay in control of the quota:** it announces how many agents it needs and only uses the ones you pick, each with its exact model and effort
+- **Parallel work without collisions:** each agent owns its own files (or its own worktree with [Orca](https://github.com/stablyai/orca)), and the lead merges one at a time
+- **Cross-vendor review:** the agent that wrote the code never reviews it; in the recorded demo the reviewer found three weak tests that were fixed before delivery
+
+<p align="center">
+  <a href="https://trinaxcode.github.io/trinaxsystem/en/"><strong>Project page</strong></a> ·
+  <a href="https://www.youtube.com/shorts/OOWUQ5Q3-y8"><strong>37-second video</strong></a> ·
+  <a href="https://github.com/TrinaxCode/trinaxsystem"><strong>Source →</strong></a>
 </p>
 
 ## 🧩 Selected work
@@ -227,7 +252,7 @@ Real products for real businesses, plus my own. Every card opens the live site.
 - **2023** · Gifts for family and practice websites
 - **2024** · Python, Django and my GitHub account (October)
 - **2025** · Harvard CS50W · first clients: Belcons, CEDAS, El Jobo, Rednura
-- **2026** · CS50x, HarvardX Professional Certificate and Stanford Code in Place · El Galillo, Shine Coffee, Neotonic, ContaNI · TrinaxAI on npm · MirrorLab · trinaxcode.com
+- **2026** · CS50x, HarvardX Professional Certificate and Stanford Code in Place · El Galillo, Shine Coffee, Neotonic, ContaNI · TrinaxAI on npm · MirrorLab · trinaxsystem · trinaxcode.com
 
 The constant has been simple: every project should teach me something the previous one could not.
 
