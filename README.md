@@ -17,7 +17,7 @@ Full-Stack Developer from **Managua, Nicaragua** (UTC−6). I build business sys
 
 ### What I've shipped
 
-- **[El Galillo](https://trinaxcode.com/blog/caso-de-estudio-el-galillo-punto-de-venta-y-print-agent?lang=en)**: point of sale for a 12-table restaurant, about 150 orders a day. I installed the waiter tablets and kitchen printers and trained the staff. *React · TypeScript · Supabase*
+- **[El Galillo](https://trinaxcode.com/blog/caso-de-estudio-el-galillo-punto-de-venta-y-print-agent?lang=en)**: point of sale for a 12-table restaurant, about 300 orders a day. I installed the waiter tablets and kitchen printers and trained the staff. *React · TypeScript · Supabase*
 - **[ContaNI](https://contani.web.app/)**: accounting for small businesses in Nicaragua: ledger, VAT, bank reconciliation, month-end close. 979 tests. *Next.js · Supabase*
 - **[TrinaxAI](https://github.com/TrinaxCode/TrinaxAI)**: open-source, local-first AI assistant on npm that answers with citations from your own files. *Python · FastAPI · React · Ollama*
 - **[Belcons Remodeling](https://belconsremodeling-production.up.railway.app/)**: quote platform for a Florida remodeling company, about 50 requests a month. *Django · PostgreSQL*
